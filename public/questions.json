@@ -1,0 +1,2284 @@
+[
+  {
+    "id": 1,
+    "topic": "Original sample exam questions",
+    "prompt": "True or False: Like k-means and unlike density-based clustering, hierarchical clustering methods require a predefined number of clusters.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "Hierarchical clustering can construct a hierarchy without specifying the number of clusters in advance. A dendrogram can be cut at a chosen height to obtain clusters."
+  },
+  {
+    "id": 2,
+    "topic": "Original sample exam questions",
+    "prompt": "As the number of training examples goes to infinity, a model trained on that data will have lower variance",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "More independent training examples generally reduce the sensitivity of the fitted model to the particular training sample. This is not a universal guarantee for every learning algorithm."
+  },
+  {
+    "id": 3,
+    "topic": "Original sample exam questions",
+    "prompt": "What is a commonly used technique for determining the optimal number of clusters in k-means clustering?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Selecting a fixed number of clusters based on prior knowledge of the dataset.",
+          "Evaluating the total intra-cluster variance for different cluster numbers.",
+          "Choosing the number of clusters randomly to explore different possibilities.",
+          "Counting the number of data points and using it as a guide to the number of clusters."
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "The elbow method compares within-cluster sums of squared distances for different values of k, looking for a point where further improvements diminish."
+  },
+  {
+    "id": 4,
+    "topic": "Original sample exam questions",
+    "prompt": "A distribution plot showing Age of students coloured by whether they progressed from that year or not.\n\nReview this distribution plot, which shows, for students in college, how progression from first year to second year depends on the age on entering the course. After reviewing the plot, please complete the following statement.\n\nProgression at the end of first year has [Answer 1] and a pandas analytical function that might be able to support your finding would be [Answer 2].",
+    "groups": [
+      {
+        "label": "Answer 1",
+        "options": [
+          "no obvious dependancy",
+          "strong",
+          "a weak"
+        ],
+        "correct": [
+          0
+        ]
+      },
+      {
+        "label": "Answer 2",
+        "options": [
+          "value_counts()",
+          "crosstab"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "The progression and non-progression bars have similar relative proportions across the main age groups (approximately 78% progress). There is no obvious dependency on age in the plot. A normalized cross-tabulation, pd.crosstab(df[\"age\"], df[\"progress\"], normalize=\"index\"), can compare progression rates across ages. The visual assessment does not establish statistical independence."
+  },
+  {
+    "id": 5,
+    "topic": "Original sample exam questions",
+    "prompt": "Which combinations of methods are commonly used to manage both bias and variance when training decision trees?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "B. Combining trees to create a random forest",
+          "A. Limiting maximum depth of the tree",
+          "C. Pruning the tree after it is grown",
+          "D. Removing randomness when splitting nodes"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "explanation": "Depth limits and pruning reduce tree complexity and can reduce variance at the cost of increased bias. Random forests average multiple trees to reduce variance. The lecture explicitly discusses depth limits and random forests; pruning is an additional standard decision-tree technique."
+  },
+  {
+    "id": 6,
+    "topic": "Original sample exam questions",
+    "prompt": "Given β₀ = 1 and β₁ = 2, what is the predicted value ŷ of the simple (univariate) linear model when x = 3?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "5",
+          "7",
+          "6",
+          "8"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "ŷ = β₀ + β₁x = 1 + 2(3) = 7."
+  },
+  {
+    "id": 7,
+    "topic": "Original sample exam questions",
+    "prompt": "A funnel-shaped pattern in a residuals-versus-fitted plot typically indicates:",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Heteroscedasticity",
+          "That the dataset is linearly separable",
+          "Multicollinearity",
+          "Normal residuals",
+          "That the model is perfectly specified"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "The spread of residuals changes with fitted values, violating the constant-variance (homoscedasticity) assumption."
+  },
+  {
+    "id": 8,
+    "topic": "Original sample exam questions",
+    "prompt": "Which statements about the confusion matrix are TRUE?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "It summarizes counts of true positives, true negatives, false positives, and false negatives.",
+          "It directly provides probability estimates for each class.",
+          "Its values change when the data is undersampled",
+          "It helps compute metrics such as precision and recall.",
+          "It is only applicable to binary classification."
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "A confusion matrix counts classification outcomes and supports metrics such as precision and recall. Undersampling the evaluated data changes the raw counts; undersampling training data alone does not necessarily change an unchanged test-set confusion matrix. Confusion matrices also support multiclass classification and do not directly provide per-observation class probabilities."
+  },
+  {
+    "id": 9,
+    "topic": "Module overview",
+    "prompt": "Which of the following tasks are examples of supervised learning?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Predicting whether a student will progress to second year",
+          "Predicting a car's fuel consumption from its specifications",
+          "Reducing a feature matrix using PCA",
+          "Classifying labelled Iris flowers by species",
+          "Grouping customers without known labels"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "explanation": "Supervised learning uses known targets during training, whether numeric or categorical."
+  },
+  {
+    "id": 10,
+    "topic": "Module overview",
+    "prompt": "True or False: Clustering requires a target label for every training observation.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "Clustering finds structure without supplied target labels."
+  },
+  {
+    "id": 11,
+    "topic": "Module overview",
+    "prompt": "Which of the following are desirable in an ethical ML workflow?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Providing transparency where possible",
+          "Supporting validation and auditability",
+          "Using representative training data",
+          "Assuming pseudonymisation always guarantees anonymity",
+          "Ignoring systematic differences in model performance across groups"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "explanation": "Representation, transparency and validation help reduce unfair or unaccountable predictions."
+  },
+  {
+    "id": 12,
+    "topic": "Module overview",
+    "prompt": "In a data mining workflow, what is the main purpose of evaluating a predictive model on unseen observations?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Choosing the target after seeing predictions",
+          "Estimating how well it generalises beyond its training data",
+          "Increasing the number of predictor columns",
+          "Guaranteeing that the model is causal"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "Evaluation estimates generalisation, not causation or training fit."
+  },
+  {
+    "id": 13,
+    "topic": "Module overview",
+    "prompt": "Which statements about classical machine learning and deep learning are generally true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Deep learning can learn feature representations during training",
+          "Classical models are often easier to interpret than large deep neural networks",
+          "Classical workflows often involve explicit feature engineering",
+          "Deep learning always requires less training data",
+          "Classical models can be effective on relatively small tabular datasets"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "The introductory lecture contrasts explicit feature preparation and learned representations."
+  },
+  {
+    "id": 14,
+    "topic": "Motivating example — classification and KNN",
+    "prompt": "Which of the following are features in the standard Iris classification dataset?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Sepal width",
+          "Petal width",
+          "Petal length",
+          "Predicted species probability",
+          "Species name"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "explanation": "The four inputs are sepal length and width and petal length and width; species is the target."
+  },
+  {
+    "id": 15,
+    "topic": "Motivating example — classification and KNN",
+    "prompt": "Why is k-nearest neighbours (KNN) commonly described as a lazy learner?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Much of its computation occurs when predicting a new observation using stored examples",
+          "It randomly predicts a class without training data",
+          "It must optimise a deep neural network before prediction",
+          "It cannot make predictions until every feature is categorical"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "KNN retains examples and uses neighbourhood comparisons at prediction time."
+  },
+  {
+    "id": 16,
+    "topic": "Motivating example — classification and KNN",
+    "prompt": "A KNN classifier uses k = 5 and uniform voting. Its neighbours have labels A, B, B, A, B. What is the predicted class?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "A and B equally",
+          "B",
+          "Impossible without fitting a linear model",
+          "A"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "B receives three votes compared with two for A."
+  },
+  {
+    "id": 17,
+    "topic": "Motivating example — classification and KNN",
+    "prompt": "What is likely to happen when k is increased substantially in a uniformly weighted KNN classifier?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Training examples are automatically removed",
+          "The classifier becomes a clustering algorithm",
+          "Sensitivity to individual noisy observations usually decreases",
+          "Decision boundaries generally become smoother",
+          "Bias may increase if the boundary becomes too smooth"
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "A larger neighbourhood averages over local variation, which can increase bias and reduce variance."
+  },
+  {
+    "id": 18,
+    "topic": "Motivating example — classification and KNN",
+    "prompt": "Which statements about k in KNN are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "It must always be odd",
+          "It is a hyperparameter",
+          "It can be selected using validation or cross-validation",
+          "It must equal the number of target classes",
+          "It is a coefficient fitted by ordinary least squares"
+        ],
+        "correct": [
+          1,
+          2
+        ]
+      }
+    ],
+    "explanation": "Odd k can reduce ties in some binary problems but is not a requirement."
+  },
+  {
+    "id": 19,
+    "topic": "Motivating example — classification and KNN",
+    "prompt": "Two observations have features (1, 2) and (4, 6). What is their Euclidean distance?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "7",
+          "25",
+          "3.5",
+          "5"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "The square root of (4 − 1)² + (6 − 2)² is 5."
+  },
+  {
+    "id": 20,
+    "topic": "Motivating example — classification and KNN",
+    "prompt": "True or False: KNN predictions using Euclidean distance can be dominated by a feature with a much larger numerical scale than the other features.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Distance is affected by the scale of each coordinate, so scaling can be important."
+  },
+  {
+    "id": 21,
+    "topic": "Motivating example — classification and KNN",
+    "prompt": "An Iris classifier correctly predicts 26 of 30 test observations. What is its accuracy to one decimal place?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "80.0%",
+          "13.3%",
+          "86.7%",
+          "96.2%"
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ],
+    "explanation": "Accuracy is 26 divided by 30."
+  },
+  {
+    "id": 22,
+    "topic": "Data handling — Python, NumPy and pandas",
+    "prompt": "Which pandas structures are commonly used to represent a one-dimensional labelled array and a two-dimensional labelled table, respectively?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Series and DataFrame",
+          "Dictionary and list",
+          "ndarray and tuple",
+          "DataFrame and Series"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "A Series represents one labelled dimension, while a DataFrame has rows and columns."
+  },
+  {
+    "id": 23,
+    "topic": "Data handling — Python, NumPy and pandas",
+    "prompt": "Which expression selects the rows in df where the column Age is greater than 21?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "`df.loc['Age', 21]`",
+          "`df['Age' > 21]`",
+          "`df[df['Age'] > 21]`",
+          "`df['Age'].mean()`"
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ],
+    "explanation": "Boolean indexing keeps rows for which the comparison is true."
+  },
+  {
+    "id": 24,
+    "topic": "Data handling — Python, NumPy and pandas",
+    "prompt": "Which statements about pandas indexing are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "`.iloc` selects by column names rather than positions",
+          "`.iloc` is integer-position-based",
+          "`.loc` can only select rows, never columns",
+          "`.loc` is primarily label-based"
+        ],
+        "correct": [
+          1,
+          3
+        ]
+      }
+    ],
+    "explanation": "Indexing by labels and integer positions are distinct operations."
+  },
+  {
+    "id": 25,
+    "topic": "Data handling — Python, NumPy and pandas",
+    "prompt": "A DataFrame contains 120 rows and 6 columns. What is the value of `df.shape`?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "120",
+          "(6, 120)",
+          "(120, 6)",
+          "720"
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ],
+    "explanation": "The shape tuple gives rows first and columns second."
+  },
+  {
+    "id": 26,
+    "topic": "Data handling — Python, NumPy and pandas",
+    "prompt": "True or False: Adding a scalar to a NumPy numeric array can apply the operation to every element without an explicit Python loop.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Vectorised operations and broadcasting enable elementwise arithmetic."
+  },
+  {
+    "id": 27,
+    "topic": "Data handling — Python, NumPy and pandas",
+    "prompt": "What does `np.array([2, 4, 6]) * 3` produce?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "A NumPy array containing [6, 12, 18]",
+          "36",
+          "[5, 7, 9]",
+          "[2, 4, 6, 2, 4, 6, 2, 4, 6]"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Multiplication of a NumPy array by a scalar is elementwise."
+  },
+  {
+    "id": 28,
+    "topic": "Data handling — Python, NumPy and pandas",
+    "prompt": "Which of the following are appropriate pandas operations for inspecting or loading tabular data?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "`df.head()` to preview rows",
+          "`df.shape()` to train a classifier",
+          "`df.predict()` to generate fitted values",
+          "`pd.read_csv()` to load a CSV file",
+          "`df.info()` to inspect columns and non-null counts"
+        ],
+        "correct": [
+          0,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "These are standard loading and inspection operations; shape is an attribute, not a model method."
+  },
+  {
+    "id": 29,
+    "topic": "Data handling — Python, NumPy and pandas",
+    "prompt": "A DataFrame contains Department and Salary columns. Which expression computes mean Salary separately for each Department?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "`df.groupby('Department')['Salary'].mean()`",
+          "`pd.crosstab(df['Salary'], df['Salary'])`",
+          "`df.groupby('Salary')['Department'].count()`",
+          "`df['Salary'].value_counts()`"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Grouping by Department and aggregating Salary gives the requested summaries."
+  },
+  {
+    "id": 30,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "Which activities are most appropriate during the first pass of EDA?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Identifying obvious missing or invalid values",
+          "Inspecting data types and checking column meanings",
+          "Selecting a final model solely from test accuracy",
+          "Drawing causal conclusions before inspecting the data",
+          "Checking the dimensions and initial contents of the dataset"
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ]
+      }
+    ],
+    "explanation": "The first pass focuses on loading, understanding and initial cleaning."
+  },
+  {
+    "id": 31,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "Which activities principally belong to the second pass of EDA?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Examining distributions of individual features",
+          "Identifying unusual values using univariate summaries or plots",
+          "Estimating final prediction accuracy",
+          "Checking the target distribution",
+          "Deploying a final model"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "explanation": "Pass two concentrates on individual variables, including the target."
+  },
+  {
+    "id": 32,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "The third pass of EDA principally investigates which of the following?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Potentially useful predictive features",
+          "Creating file paths for data loading",
+          "Relationships between predictor variables",
+          "Relationships between features and the target",
+          "Installing Python packages"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "The third pass studies relationships and informs feature selection."
+  },
+  {
+    "id": 33,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "Which statements about the data values [2, 3, 3, 4, 100] are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The mean is 3",
+          "The distribution contains a large potential outlier",
+          "The median is 3",
+          "The mode is 100",
+          "The mean is more influenced by the large value than the median"
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "The mean is 22.4; the median and mode are both 3."
+  },
+  {
+    "id": 34,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "A numeric feature has Q1 = 10 and Q3 = 18. Which observation is beyond the usual 1.5 × IQR upper fence?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "30",
+          "22",
+          "31",
+          "18"
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ],
+    "explanation": "IQR is 8; the upper fence is 18 + 12 = 30."
+  },
+  {
+    "id": 35,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "An HR dataset has a numeric MonthlyIncome feature and categorical Attrition target. Which plots can help compare income distributions by attrition status?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "A histogram of row index without attrition information",
+          "A violin plot of income grouped by Attrition",
+          "Overlaid income histograms separated by Attrition",
+          "A pie chart of employee identifiers",
+          "A boxplot of MonthlyIncome grouped by Attrition"
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "These plots compare a numerical variable across categories."
+  },
+  {
+    "id": 36,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "True or False: A Pearson correlation close to zero establishes that two variables are statistically independent.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "Pearson correlation measures linear association; nonlinear dependence can exist even when it is zero."
+  },
+  {
+    "id": 37,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "Two departments have 80/100 and 40/50 employees retained, respectively. Which conclusions are justified?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The departments have identical employee counts",
+          "Both departments have an 80% retention rate",
+          "Raw retention counts alone can mislead when group sizes differ",
+          "Retention is twice as likely in the first department",
+          "A count plot without group denominators proves the first department performs better"
+        ],
+        "correct": [
+          1,
+          2
+        ]
+      }
+    ],
+    "explanation": "Comparing proportions accounts for different group sizes; identical sample rates do not establish population independence."
+  },
+  {
+    "id": 38,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "Which statements about missing data are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Rows with missing values can never be used in machine learning",
+          "Dropping rows may remove useful information or introduce bias",
+          "A missing-value strategy should consider why values are missing",
+          "`df.isna().sum()` can count missing values by column",
+          "Replacing all missing values with zero is always safe"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "Missingness may require inspection, imputation or exclusion depending on its context."
+  },
+  {
+    "id": 39,
+    "topic": "Exploratory data analysis — all three passes and visualisation",
+    "prompt": "In a seaborn scatterplot of TotalWorkingYears against MonthlyIncome, what is the purpose of `hue='Attrition'`?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "It encodes Attrition categories using different colours",
+          "It computes a regression coefficient for each observation",
+          "It converts income into a categorical target",
+          "It removes all non-attrition observations"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Hue adds a visual grouping dimension, as in the HR analytics practical."
+  },
+  {
+    "id": 40,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "In a supervised learning problem with 150 observations and four predictors, what are typical shapes of X and y for one target per observation?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "X: (150, 5), y: (4,)",
+          "X: (4, 150), y: (4,)",
+          "X: (150, 4), y: (150,)",
+          "X: (150,), y: (150, 4)"
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ],
+    "explanation": "The feature matrix has one row per observation and one column per predictor; y has one target per row."
+  },
+  {
+    "id": 41,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "A model has a very low training error but much higher validation error. Which statements are reasonable?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "This proves the model has high bias and zero variance",
+          "Selecting an even more flexible model is guaranteed to solve the problem",
+          "The gap proves that the target is normally distributed",
+          "Reducing model complexity may help",
+          "The model may be overfitting"
+        ],
+        "correct": [
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "The generalisation gap is a common sign of overfitting, although distribution differences may also cause it."
+  },
+  {
+    "id": 42,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "True or False: A model with high bias can have low variance because it is too restrictive to capture the underlying relationship.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "An inflexible model may consistently underfit different training samples."
+  },
+  {
+    "id": 43,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "In the usual squared-error bias–variance decomposition, which terms contribute to expected prediction error?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Model variance",
+          "The number of DataFrame columns alone",
+          "Irreducible noise",
+          "Test set row order",
+          "Squared bias"
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "Expected squared prediction error decomposes into squared bias, variance and noise under the standard assumptions."
+  },
+  {
+    "id": 44,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "What is the main purpose of `stratify=y` in a classification train-test split?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "To remove the need for a test set",
+          "To approximately preserve the original class proportions in each subset",
+          "To ensure each target class is equally frequent regardless of original proportions",
+          "To standardise all numerical features"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "Stratification attempts to retain class proportions, including when labels are imbalanced."
+  },
+  {
+    "id": 45,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "For an 80:20 train-test split of 150 Iris observations, how many observations are in the test set?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "120",
+          "15",
+          "80",
+          "30"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "20% of 150 is 30."
+  },
+  {
+    "id": 46,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "Which statements about one-hot and ordinal encoding are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Encoding red=1, green=2 and blue=3 always preserves meaningful distances",
+          "Ordinal encoding can represent a meaningful ordering such as small, medium, large",
+          "One-hot encoding requires all categorical features to have exactly two categories",
+          "`pd.get_dummies()` can create indicator columns",
+          "One-hot encoding is appropriate for unordered categories such as colour"
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "Nominal categories have no inherent order; ordinal categories do."
+  },
+  {
+    "id": 47,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "A scaler fitted on training data has mean 20 and standard deviation 5. What is the standardised value of x = 30?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "2",
+          "0.5",
+          "6",
+          "10"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Standardisation uses (30 − 20)/5 = 2."
+  },
+  {
+    "id": 48,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "Which actions are appropriate when evaluating a model that requires scaling?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Fit the scaler using the training data",
+          "Fit the scaler on the full dataset before cross-validation to guarantee independence",
+          "Apply the fitted training scaler to the test data",
+          "Fit preprocessing separately inside each cross-validation training fold",
+          "Fit a different scaler on the test data"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "Learning preprocessing from held-out data can cause leakage and inconsistent evaluation."
+  },
+  {
+    "id": 49,
+    "topic": "Data modelling, encoding, scaling and validation",
+    "prompt": "Which statements about cross-validation and hyperparameter tuning are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The final test set should be repeatedly used to tune hyperparameters",
+          "K-fold cross-validation trains on different subsets and validates on held-out folds",
+          "A validation score can help compare choices of k or feature subsets",
+          "Variation across fold scores can indicate uncertainty in model performance",
+          "Cross-validation always produces identical scores across folds"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "Cross-validation provides repeated evaluation for selecting model configurations; final testing should remain separate."
+  },
+  {
+    "id": 50,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "A multiple linear regression model is ŷ = 4 + 2x₁ − 3x₂. What is ŷ when x₁ = 5 and x₂ = 2?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "8",
+          "−8",
+          "12",
+          "20"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Substitute the two features: 4 + 10 − 6 = 8."
+  },
+  {
+    "id": 51,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "If the observed target is 15 and the predicted value is 18, what is the residual using observed minus predicted?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "33",
+          "−3",
+          "0",
+          "3"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "Residual = y − ŷ = 15 − 18."
+  },
+  {
+    "id": 52,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "Which objective is minimised by ordinary least squares (OLS) linear regression?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The sum of absolute feature values",
+          "The sum of squared residuals",
+          "The number of incorrectly classified observations",
+          "The sum of signed residuals alone"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "OLS selects coefficients to minimise squared prediction errors on the fitted data."
+  },
+  {
+    "id": 53,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "True or False: In simple linear regression with an intercept, the slope gives the predicted change in the target for a one-unit increase in the predictor.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "The slope describes the change in the fitted line per unit of x, not necessarily a causal effect."
+  },
+  {
+    "id": 54,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "Which statements about a residuals-versus-fitted plot are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Residuals must all equal zero for a useful model",
+          "A high R² guarantees there will be no visible pattern",
+          "A random cloud around zero with roughly constant spread is generally desirable",
+          "A spread that grows with fitted values suggests non-constant error variance",
+          "A curved systematic pattern may indicate an inadequately modelled relationship"
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "Residual plots help diagnose functional form and error variance."
+  },
+  {
+    "id": 55,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "For residuals −2, 1 and 3, what is the mean squared error (MSE)?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "14/3",
+          "2",
+          "14",
+          "√(14/3)"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "The squared residuals are 4, 1 and 9; their mean is 14/3."
+  },
+  {
+    "id": 56,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "For the same residuals −2, 1 and 3, which value is the mean absolute error (MAE)?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "2",
+          "14/3",
+          "2/3",
+          "√(14/3)"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "MAE is (2 + 1 + 3)/3 = 2."
+  },
+  {
+    "id": 57,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "Which statements about regression error metrics are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "MSE is always numerically smaller than MAE",
+          "Squared error places relatively greater emphasis on large residuals than absolute error",
+          "MAE cancels positive and negative errors",
+          "RMSE is expressed in the same units as the target",
+          "Lower MAE on the same evaluation data indicates smaller average absolute prediction error"
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "Absolute and squared losses treat the magnitude of errors differently; RMSE restores the original units."
+  },
+  {
+    "id": 58,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "A model fitted with an intercept has residual sum of squares 20 and total sum of squares 100. What is its R²?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "0.04",
+          "0.8",
+          "0.2",
+          "1.2"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "R² = 1 − RSS/TSS = 1 − 20/100."
+  },
+  {
+    "id": 59,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "Which of the following are standard considerations for the classical linear regression model?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Whether errors are independent under the usual independent-observations model",
+          "Whether the target must contain exactly two categories",
+          "Whether the conditional mean relationship is adequately represented by the model",
+          "Whether every predictor must be normally distributed",
+          "Whether errors have approximately constant variance"
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "Linearity of the modelled mean, error variance and independence matter; predictors need not be normal."
+  },
+  {
+    "id": 60,
+    "topic": "Regression 1 — fitting, assumptions and loss",
+    "prompt": "A diamond-price model has a coefficient of 500 for carat weight. Assuming the model is additive and has no interaction with carat, what does this coefficient mean?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The model has exactly 500 currency units of residual error",
+          "Every diamond costs 500",
+          "Predicted price increases by 500 currency units per additional carat, holding other predictors fixed",
+          "500% more price for every unit of carat"
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ],
+    "explanation": "A multiple regression coefficient describes the conditional fitted change associated with a feature."
+  },
+  {
+    "id": 61,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "A binary classifier reports TP = 40, FP = 10, TN = 45 and FN = 5. What is its precision?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "90%",
+          "80%",
+          "85%",
+          "88.9%"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "Precision = TP/(TP + FP) = 40/50."
+  },
+  {
+    "id": 62,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "For TP = 40, FP = 10, TN = 45 and FN = 5, what is the recall (sensitivity), rounded to one decimal place?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "88.9%",
+          "85.0%",
+          "81.8%",
+          "80.0%"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Recall = TP/(TP + FN) = 40/45."
+  },
+  {
+    "id": 63,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "Which statements about false positives and false negatives are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Recall is especially relevant when missing positive cases is costly",
+          "Precision and recall are always identical",
+          "A false positive is an actual negative predicted as positive",
+          "A false negative is an actual positive predicted as negative",
+          "Specificity is the proportion of actual positives correctly detected"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "Recall measures detected positives, while specificity measures correctly classified negatives."
+  },
+  {
+    "id": 64,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "A dataset contains 990 negative and 10 positive cases. A model predicts negative for every case. Which statements are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "It has ten true positives",
+          "Its recall for the positive class is zero",
+          "Its recall for the positive class is 99%",
+          "Its accuracy is 99%",
+          "Accuracy alone would give a misleading impression of its ability to detect positives"
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "The model correctly labels all negatives but misses every positive case."
+  },
+  {
+    "id": 65,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "Which expression represents the F1-score in terms of precision P and recall R, assuming P + R > 0?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "2PR/(P + R)",
+          "P × R",
+          "P + R",
+          "(P + R)/2"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "F1 is the harmonic mean of precision and recall."
+  },
+  {
+    "id": 66,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "Which statements about binary logistic regression are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The logistic function maps a linear score to a probability between 0 and 1",
+          "A classification threshold can convert the probability to a class label",
+          "It predicts an unrestricted numeric target exactly like OLS",
+          "The log-odds are modelled as a linear combination of features",
+          "The target must have more than two classes"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "explanation": "Binary logistic regression models class probability through the logistic link."
+  },
+  {
+    "id": 67,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "When the linear score z = β₀ + β₁x in binary logistic regression is zero, what is the predicted positive-class probability?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "0",
+          "1",
+          "−0.5",
+          "0.5"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "The sigmoid is 1/(1 + exp(−z)), giving 1/2 when z = 0."
+  },
+  {
+    "id": 68,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "A binary classifier predicts positive when its positive-class score exceeds a threshold. What generally happens if the threshold is lowered on a fixed evaluation dataset?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The false positive rate must decrease",
+          "Recall cannot decrease",
+          "The number of predicted positives cannot decrease",
+          "The false positive rate cannot decrease",
+          "Specificity cannot increase"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "Lowering the threshold includes additional cases; it cannot remove an existing positive prediction."
+  },
+  {
+    "id": 69,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "Which statements about an ROC curve are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "A random ranking has expected AUC of about 0.5",
+          "The horizontal axis is precision",
+          "An AUC of 1 represents perfect ranking on the evaluated data",
+          "It plots true positive rate against false positive rate as the threshold varies",
+          "AUC must be maximised by setting the threshold to 0.5"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "ROC assesses discrimination across thresholds rather than one fixed operating point."
+  },
+  {
+    "id": 70,
+    "topic": "Classification 1 — metrics, logistic regression and PCA",
+    "prompt": "True or False: Standard PCA constructs new components from the original numerical features, rather than simply ranking original columns and keeping the highest-ranked ones.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "PCA creates linear combinations ordered by explained variance, without using class labels in standard PCA."
+  },
+  {
+    "id": 71,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "Which statements about multicollinearity in a linear regression model are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "It is identical to heteroscedasticity",
+          "It can be investigated using predictor correlations",
+          "It can occur when predictors are strongly linearly related",
+          "It can make individual coefficient estimates unstable",
+          "It means the target must have a categorical data type"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "Collinearity concerns relations among predictors, not the conditional variance of errors."
+  },
+  {
+    "id": 72,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "A residual plot shows increasing noise variance at larger predictor values. Which approach may address unequal error variance when suitable weights can be estimated?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Increasing k in KNN",
+          "One-hot encoding the numeric target",
+          "Using the confusion matrix as the loss function",
+          "Weighted least squares"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "Weighted least squares can downweight observations with greater error variance."
+  },
+  {
+    "id": 73,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "Which statements about a logarithmic transformation of a strictly positive target are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "It can be directly applied to negative target values using the real logarithm",
+          "It is guaranteed to remove all model bias",
+          "Predictions on the log scale must be back-transformed appropriately if needed on the original scale",
+          "It can sometimes reduce right skew or stabilise variance",
+          "It always makes the original features uncorrelated"
+        ],
+        "correct": [
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "Transformations can improve model behaviour but are not universal fixes."
+  },
+  {
+    "id": 74,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "A regression model includes x₁, x₂ and x₁x₂. What does the product term represent?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "A residual",
+          "An interaction between the two predictors",
+          "A binary target",
+          "A regularisation hyperparameter"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "An interaction allows the effect associated with one predictor to depend on the other."
+  },
+  {
+    "id": 75,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "What is the basic idea of forward feature selection?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Start with a small model and add candidate predictors according to a selection criterion",
+          "Remove all continuous features before fitting",
+          "Select features solely by their column index",
+          "Fit every possible feature and keep them regardless of performance"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Forward selection builds a model incrementally by considering additional terms."
+  },
+  {
+    "id": 76,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "Which statements about ridge regression are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Its defining property is setting many coefficients exactly to zero",
+          "It is a density-based clustering method",
+          "It can help stabilise models with correlated predictors",
+          "The regularisation strength can be chosen using cross-validation",
+          "It uses an L2-type penalty on coefficient magnitude"
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "Ridge shrinks coefficients, helping control instability and overfitting."
+  },
+  {
+    "id": 77,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "Which statements about lasso regression are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Its penalty is unaffected by λ",
+          "It uses an L2 squared penalty rather than an L1 penalty",
+          "It can shrink some fitted coefficients exactly to zero",
+          "It requires all predictors to be independent",
+          "It uses an L1 penalty on coefficient magnitude"
+        ],
+        "correct": [
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "Lasso's penalty encourages sparse models and therefore can perform implicit feature selection."
+  },
+  {
+    "id": 78,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "True or False: When the regularisation penalty weight λ is zero, the penalised least-squares objective reduces to the ordinary least-squares objective.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "The additional penalty contributes zero when λ = 0."
+  },
+  {
+    "id": 79,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "What is a likely effect of making λ excessively large in a ridge or lasso model?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The test data are automatically added to the training data",
+          "All features necessarily acquire larger coefficients",
+          "The model must achieve perfect test accuracy",
+          "The model can underfit because excessive shrinkage increases bias"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "Very strong regularisation can prevent the model from capturing important relationships."
+  },
+  {
+    "id": 80,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "In the Credit Balance practical, suppose cross-validation produces mean validation MSEs of 125, 102, 110 and 145 for λ values 0.01, 0.1, 1 and 10 respectively. Which λ should be chosen if the sole selection rule is minimum mean validation MSE?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "1",
+          "0.01",
+          "0.1",
+          "10"
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ],
+    "explanation": "The smallest supplied validation MSE is 102, at λ = 0.1. These are illustrative values, not reported notebook outputs."
+  },
+  {
+    "id": 81,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "Which statements about fitting a high-degree polynomial are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "A polynomial with many terms may fit random variation in training data",
+          "Increasing degree is guaranteed to lower validation error",
+          "A polynomial regression may be linear in coefficients even when nonlinear in x",
+          "Regularisation can restrain the magnitude of fitted coefficients",
+          "A model using x² cannot be linear in its fitted coefficients"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "explanation": "Polynomial features extend linear models, but flexibility must be controlled to avoid overfitting."
+  },
+  {
+    "id": 82,
+    "topic": "Regression 2 — robust modelling, regularisation and feature selection",
+    "prompt": "Which statements about PCA for correlated numerical predictors are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The first component always corresponds to the most predictive original feature",
+          "Feature scaling can affect the resulting components",
+          "Keeping fewer components can reduce dimensionality",
+          "Standard PCA requires known target labels",
+          "Principal components are mutually orthogonal directions"
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "PCA finds directions of variation; retained variation is not guaranteed to be predictive of a target."
+  },
+  {
+    "id": 83,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "Which statements about an ordinary axis-aligned classification decision tree are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "It must calculate distances to the k nearest training points",
+          "Every leaf contains exactly one training observation",
+          "Internal nodes test conditions on features",
+          "A numerical split usually compares one feature with a threshold",
+          "Leaves can represent predicted classes or class proportions"
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "Tree paths apply sequential feature tests and leaves represent subsets of data."
+  },
+  {
+    "id": 84,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "Which split is preferable when training a classification tree using an impurity-reduction criterion?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "A split selected only because its threshold is zero",
+          "A split that maximises the weighted impurity of the children",
+          "A split that always uses the target as an input feature",
+          "A split that gives the largest reduction in weighted child impurity relative to the parent"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "A tree typically chooses the candidate split with the greatest impurity improvement."
+  },
+  {
+    "id": 85,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "A classification tree node contains 50 class A and no class B observations. What is its entropy (in bits)?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "50",
+          "1",
+          "0.5",
+          "0"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "A pure node has no class uncertainty; its entropy is zero."
+  },
+  {
+    "id": 86,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "For a binary tree node with equal proportions of both classes, what is its Gini impurity, using 1 − Σpᵢ²?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "0.25",
+          "1",
+          "0",
+          "0.5"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "Gini impurity is 1 − (0.5² + 0.5²) = 0.5."
+  },
+  {
+    "id": 87,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "True or False: An unconstrained decision tree is guaranteed to generalise well if it classifies every training observation correctly.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "Perfect training accuracy can be a result of overfitting."
+  },
+  {
+    "id": 88,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "Which statements about random forests are generally true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "All trees are required to be identical",
+          "Random selection of candidate features can reduce correlation between trees",
+          "Aggregating diverse trees can reduce variance compared with a single unstable tree",
+          "It is a form of k-means clustering",
+          "A forest combines predictions from multiple trees"
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "Randomisation and aggregation are central to random forests."
+  },
+  {
+    "id": 89,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "Which probability is the posterior probability of class C after observing features X?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "P(C given X)",
+          "P(X)",
+          "P(X given C)",
+          "P(C) alone"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "The posterior updates the class probability using observed evidence."
+  },
+  {
+    "id": 90,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "What is the defining independence assumption of Naive Bayes classification?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The target is independent of every predictor",
+          "The predictors must be mutually independent across the entire population",
+          "Predictors are conditionally independent given the class",
+          "All class prior probabilities must be equal"
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ],
+    "explanation": "The assumption factorises feature likelihoods within each class."
+  },
+  {
+    "id": 91,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "Two classes A and B have priors 0.4 and 0.6. For an observed feature x, likelihoods P(x given A) = 0.8 and P(x given B) = 0.2. Which class has the greater posterior probability?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "A because its unnormalised posterior score is 0.32 versus 0.12",
+          "Both are equal",
+          "B because its prior is greater",
+          "It cannot be determined without knowing the name of the feature"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "Compare prior × likelihood; the common evidence denominator cancels."
+  },
+  {
+    "id": 92,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "Which statements about Naive Bayes and Gaussian Naive Bayes are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Gaussian Naive Bayes assumes that the target is normally distributed",
+          "Naive Bayes needs a predefined number of clusters but no class labels",
+          "An ordinary Naive Bayes classifier can be trained on labelled data",
+          "Gaussian Naive Bayes commonly models continuous feature values within each class with normal distributions",
+          "Naive Bayes combines class priors and feature likelihoods"
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "Gaussian likelihoods apply to features conditional on a class, not to the categorical class itself."
+  },
+  {
+    "id": 93,
+    "topic": "Classification 2 — decision trees and Naive Bayes",
+    "prompt": "A target takes ordered values poor, fair, good and excellent. Which statements are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The class order is meaningless",
+          "Predicting excellent instead of poor can be considered a more severe ordering error than predicting fair instead of poor",
+          "The target is ordinal",
+          "It is necessarily a continuous variable with equally spaced values",
+          "An evaluation scheme may account for the ordering"
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "Ordinal labels have a meaningful order, although their numerical spacing need not be uniform."
+  },
+  {
+    "id": 94,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "Which statements about density-based clustering in the clustering practical are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "DBSCAN and HDBSCAN can identify groups without supplied class labels",
+          "HDBSCAN requires the same fixed number of clusters as k-means",
+          "The number of clusters in DBSCAN is set by a supervised target",
+          "Cluster IDs automatically equal the original digit labels in NIST data",
+          "Density-based clustering can identify noise observations"
+        ],
+        "correct": [
+          0,
+          4
+        ]
+      }
+    ],
+    "explanation": "DBSCAN and HDBSCAN use density structure; cluster identifiers need not match known classes."
+  },
+  {
+    "id": 95,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "For points (2, 1) and (5, 5), what is their Manhattan distance?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "7",
+          "25",
+          "1",
+          "5"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "The L1 distance is the sum of absolute coordinate differences: 3 + 4."
+  },
+  {
+    "id": 96,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "Two observations have three unordered categorical attributes: (red, small, round) and (blue, small, round). What is their simple matching dissimilarity, defined as the proportion of attributes that differ?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "2/3",
+          "1/3",
+          "0",
+          "3"
+        ],
+        "correct": [
+          1
+        ]
+      }
+    ],
+    "explanation": "Only the colour differs, so one of three attributes is a mismatch. Matching-based distances avoid imposing arbitrary numeric spacing on nominal values."
+  },
+  {
+    "id": 97,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "What does agglomerative hierarchical clustering do initially?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Randomly assigns all observations to k fixed centroids",
+          "Starts with one cluster containing all observations and splits it",
+          "Trains a classifier on known cluster labels",
+          "Starts with each observation as its own cluster and progressively merges clusters"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "Agglomerative clustering is bottom-up; divisive clustering is top-down."
+  },
+  {
+    "id": 98,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "In hierarchical clustering, which linkage definitions are correct?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "All linkage definitions necessarily produce the same dendrogram",
+          "Average linkage uses an average of pairwise distances between clusters",
+          "Complete linkage uses the maximum pairwise distance between clusters",
+          "Single linkage uses the maximum pairwise distance",
+          "Single linkage uses the minimum pairwise distance between clusters"
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "Linkage specifies how the distance between two groups is calculated."
+  },
+  {
+    "id": 99,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "True or False: Cutting a standard agglomerative dendrogram at a higher merge-distance threshold generally results in fewer clusters or the same number, not more clusters.",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "At higher thresholds more merges have been included."
+  },
+  {
+    "id": 100,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "Which operations form the core of the standard k-means algorithm?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Replace centroids with the most frequent class label",
+          "Assign observations to their closest current centroid",
+          "Repeat assignment and centroid updates until a stopping criterion is met",
+          "Split a supervised target into training and test labels at each iteration",
+          "Recalculate each centroid as the mean of its assigned observations"
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "K-means alternates assignment and update steps to reduce its objective."
+  },
+  {
+    "id": 101,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "A k-means cluster contains (1, 3), (3, 5) and (5, 7). What is its centroid?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "(3, 5)",
+          "(9, 15)",
+          "(5, 7)",
+          "(2, 4)"
+        ],
+        "correct": [
+          0
+        ]
+      }
+    ],
+    "explanation": "The centroid is the coordinatewise mean: (9/3, 15/3)."
+  },
+  {
+    "id": 102,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "Which statements about standard k-means are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Different initial centroid positions can lead to different final solutions",
+          "It assigns probabilities of membership in multiple clusters as its standard output",
+          "Scaling numerical features can affect the resulting clusters",
+          "It always finds the global optimum from a single initialisation",
+          "It can be sensitive to outliers"
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "explanation": "K-means optimises a local, distance-based objective with hard memberships."
+  },
+  {
+    "id": 103,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "The optimal within-cluster sum of squares for k = 1, 2, 3, 4, 5 is 1000, 550, 210, 195, 185 respectively. Which k is the most plausible elbow?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        "correct": [
+          2
+        ]
+      }
+    ],
+    "explanation": "The improvement drops sharply after three clusters, suggesting a reasonable trade-off."
+  },
+  {
+    "id": 104,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "Which statements distinguish a Gaussian mixture model (GMM) from standard k-means?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Standard k-means estimates full Gaussian covariance matrices for every cluster",
+          "A GMM can produce probabilistic membership responsibilities",
+          "A GMM requires the true class labels for fitting",
+          "A GMM can model elliptical components with appropriate covariance settings",
+          "Expectation-maximisation is commonly used to fit a GMM"
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "GMMs describe data as mixtures of probability distributions; k-means uses hard assignments and centroids."
+  },
+  {
+    "id": 105,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "In expectation-maximisation for a Gaussian mixture model, which description is correct?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "The E-step estimates component responsibilities using current parameters",
+          "The E-step deletes all uncertain observations",
+          "The procedure is supervised by a supplied species label",
+          "The M-step updates parameters using the estimated responsibilities",
+          "The M-step fixes every component mean to zero"
+        ],
+        "correct": [
+          0,
+          3
+        ]
+      }
+    ],
+    "explanation": "EM alternates responsibility estimation and parameter updates."
+  },
+  {
+    "id": 106,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "Which of the following statements about DBSCAN are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "It can label some observations as noise",
+          "It uses a minimum-samples or minimum-neighbourhood-size parameter",
+          "It is limited to spherical clusters",
+          "It requires k to be fixed in advance",
+          "It uses a neighbourhood-distance parameter, commonly called eps"
+        ],
+        "correct": [
+          0,
+          1,
+          4
+        ]
+      }
+    ],
+    "explanation": "DBSCAN identifies density-connected regions and can leave isolated observations unassigned."
+  },
+  {
+    "id": 107,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "A DBSCAN point is not a core point, but lies within the eps-neighbourhood of a core point. What is it normally called?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "Noise point",
+          "Principal component",
+          "Centroid",
+          "Border point"
+        ],
+        "correct": [
+          3
+        ]
+      }
+    ],
+    "explanation": "A border point is reachable from a core point but does not itself meet the core density requirement."
+  },
+  {
+    "id": 108,
+    "topic": "Clustering — distance, hierarchies, k-means, GMM and density",
+    "prompt": "Which statements about silhouette scores are true?",
+    "groups": [
+      {
+        "label": "",
+        "options": [
+          "A negative score always means a perfect clustering",
+          "They require the ground-truth class label of every observation",
+          "A score near +1 indicates a well-separated assignment for that observation",
+          "They compare cohesion within a cluster with separation from nearby clusters",
+          "Scores near zero can indicate overlapping or boundary observations"
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "explanation": "Silhouette scores range from −1 to +1 and assess relative within- and between-cluster distances."
+  }
+]

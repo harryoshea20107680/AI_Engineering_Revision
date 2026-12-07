@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+const qs=JSON.parse(readFileSync(new URL('./public/questions.json',import.meta.url)));
+test('all 108 source question IDs and valid answer keys',()=>{assert.equal(qs.length,108);qs.forEach((q,i)=>{assert.equal(q.id,i+1);assert.ok(q.prompt&&q.explanation&&q.topic);q.groups.forEach(g=>{assert.ok(g.options.length>=2);assert.ok(g.correct.length);assert.equal(new Set(g.correct).size,g.correct.length);g.correct.forEach(c=>assert.ok(Number.isInteger(c)&&c>=0&&c<g.options.length))})});assert.equal(qs[3].groups.length,2)});
